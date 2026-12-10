@@ -49,6 +49,7 @@ nav_order: 1
       <ul>
         <li><a href="{{ '/publications/#tabarsi2025merryquery' | relative_url }}">MerryQuery: A Trustworthy LLM-Powered Tool Providing Personalized Support for Educators and Students</a><span class="work-venue">AAAI 2025 · Best Demo</span><p>I led the design and evaluation of the classroom assistant.</p></li>
         <li><a href="{{ '/publications/#tabarsi2026merryquery' | relative_url }}">MerryQuery in the Loop: How Students Use and Perceive a GenAI-Powered Assistant</a><span class="work-venue">SIGCSE 2026 · SRC poster</span><p>A semester-long study of students' use and perceptions of GenAI support.</p></li>
+        <li><a href="{{ '/publications/#tabarsi2027prompt' | relative_url }}">Prompt to Practice: AI Prompting Guide for CS1 Test Preparation</a><span class="work-venue">SIGCSE 2027 · Poster · In press</span><p>A guide to prompting AI for CS1 test preparation.</p></li>
         <li><a href="{{ '/publications/#tabarsi2026helplens' | relative_url }}">Characterizing Teaching Staff and LLM Responses to Forum Queries in Introductory Programming</a><span class="work-venue">To be submitted</span><p>HelpLens: a pedagogical framework and annotated dataset for analyzing instructional choices.</p></li>
       </ul>
     </div>
@@ -115,7 +116,7 @@ nav_order: 1
 
   <aside class="research-extension">
     <h2>Beyond computing classrooms</h2>
-    <p>These questions also inform <a href="{{ '/publications/#li2026safetalk' | relative_url }}">SafeTalk</a>, an expert-informed AI coaching system for rehearsing parent–teen health conversations. I mentored its design and evaluation, extending this work on responsible AI support into health communication.</p>
+    <p>These questions also inform <a href="{{ '/publications/#li2026safetalk' | relative_url }}">SafeTalk</a>, an expert-informed AI coaching system for rehearsing parent–teen health conversations. I mentored its design and evaluation, extending this work on responsible AI support into health communication. A <a href="{{ '/publications/#li2026aicoaching' | relative_url }}">paper from this project</a>, on barriers to parent–teen sexual health communication and their design implications for AI coaching, has been accepted at HCI International 2027.</p>
   </aside>
   <p><a class="academic-text-link" href="{{ '/publications/' | relative_url }}">See all publications <span aria-hidden="true">↗</span></a></p>
 </div>
