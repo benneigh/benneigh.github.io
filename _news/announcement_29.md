@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our poster *Prompt to Practice*, a guide to prompting AI for CS1 exam prep, is headed to [SIGCSE 2027](https://2027.sigcse-ts.acm.org/) in Sacramento! 📄
+Our poster _Prompt to Practice_, a guide to prompting AI for CS1 exam prep, is headed to [SIGCSE 2027](https://2027.sigcse-ts.acm.org/) in Sacramento! 📄
